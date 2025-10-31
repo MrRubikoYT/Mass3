@@ -1,0 +1,14 @@
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\bin\Debug\net8.0\Mass3.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\bin\Debug\net8.0\Mass3.deps.json
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\bin\Debug\net8.0\Mass3.runtimeconfig.json
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\bin\Debug\net8.0\Mass3.dll
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\bin\Debug\net8.0\Mass3.pdb
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\obj\Debug\net8.0\Mass3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\obj\Debug\net8.0\Mass3.AssemblyInfoInputs.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\obj\Debug\net8.0\Mass3.AssemblyInfo.cs
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\obj\Debug\net8.0\Mass3.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\obj\Debug\net8.0\Mass3.dll
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\obj\Debug\net8.0\refint\Mass3.dll
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\obj\Debug\net8.0\Mass3.pdb
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\obj\Debug\net8.0\Mass3.genruntimeconfig.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Mass3\Mass3\obj\Debug\net8.0\ref\Mass3.dll
